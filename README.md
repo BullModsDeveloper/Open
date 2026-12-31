@@ -1,4 +1,4 @@
-update_enabled=false
+update_enabled=true
 force_update=true
 version=2.1
 title=BULL MODS UPDATE
