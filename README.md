@@ -1,5 +1,5 @@
 update_enabled=true
-force_update=true
+force_update=false
 version=2.2
 title=BULL MODS UPDATE
 message=A new version is available! Please download the latest version.
